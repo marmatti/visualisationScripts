@@ -1,0 +1,28 @@
+# 1. Set background color to white
+color Display Background white
+
+# 2. Set projection to Orthographic
+display projection Orthographic
+
+# 3. Turn depth cueing off
+display depthcue off
+
+# 4. Turn axes off
+axes location off
+
+# 5. Set Cue Density to 0.0
+# (Note: depthcue off usually handles this, but this explicitly zeros the density)
+display cuepoints 0.0
+
+# 6. Set default representation to NewCartoon for proteins
+# This changes the "default" look for any newly loaded molecule
+mol default style NewCartoon
+
+# 7. Set Render Mode to GLSL
+display rendermode GLSL
+
+# 8. Set Near Clip to 0.0
+display nearclip 0.0
+
+# Optional: Add a confirmation message to the console
+puts "--- Publication Styles Loaded: White BG, Orthographic, No Depthcue ---"
